@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+| [0342-power-of-four](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0633-sum-of-square-numbers](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0836-rectangle-overlap) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
 |  |
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
+| [0342-power-of-four](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/0476-number-complement) |
 | [1009-complement-of-base-10-integer](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/1009-complement-of-base-10-integer) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shivam-0555/100DaysLeetCodeChallenge/tree/master/2351-first-letter-to-appear-twice) |
